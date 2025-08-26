@@ -1,0 +1,29 @@
+[PROFIL]
+Nama: [Adinda Dwi Apriliani]
+Email: [adindaapriliani26@gmail.com]
+Telepon: [Nomor Telepon Anda]
+Alamat: [Mandiraja Wetan RT 03/RW 03,Mandiraja, Banjarnegara, Jawa Tengah]
+Ringkasan: [Saya adalah seorang pelajar SMKN 1 Bawang jurusan PPLG yang fokus pada pengembangan gim ]
+
+[ PENDIDIKAN]
+- 2013-2015: TK Al-Fatah
+- 2015-2021: SD N 1 Parakancanggah
+- 2021-2024: SMP N 1 Mandiraja
+- Saat ini : SMK N 1 BAWANG
+
+[KEMAMPUAN]
+-Pemrograman Game: Menguasai bahasa pemrograman seperti C# untuk pengembangan gim.
+
+-Game Engine: Terbiasa menggunakan Unity untuk membuat gim 2D maupun 3D.
+
+-Desain Gim: Memahami konsep gameplay, level design, mekanik, serta user experience dalam gim.
+
+-Grafis & Animasi: Dasar penggunaan software seperti Blender, Photoshop, atau Illustrator untuk asset 2D/3D.
+
+-Pemrograman Berorientasi Objek (OOP): Menerapkan konsep OOP dalam pembuatan aplikasi maupun gim.
+
+-Version Control: Terbiasa menggunakan Git/GitHub untuk kolaborasi proyek.
+
+-Problem Solving & Kreativitas: Terampil dalam mencari solusi logis serta membuat ide gim yang inovatif.
+
+-Kerja Tim: Berpengalaman mengerjakan project kelompok dengan pembagian peran (developer, designer, tester).
